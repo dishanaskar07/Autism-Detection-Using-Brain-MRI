@@ -1,5 +1,4 @@
 # Autism-Detection-Using-Brain-MRI
-# Autism Detection Using Brain MRI
 
 ## Dataset
 
